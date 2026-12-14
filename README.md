@@ -17,7 +17,7 @@
 <img src="https://github.com/TheWicklowWolf/Lidify/blob/main/src/static/lidify.png" alt="image" width="400" >
 </div>
 
-[**Lidify**](https://github.com/TheWicklowWolf/Lidify) - Music discovery tool that provides recommendations based on selected Lidarr artists, using Spotify or LastFM.
+[**Lidify**](https://github.com/TheWicklowWolf/Lidify) - Music discovery tool that provides recommendations based on selected Lidarr artists, using MusicBrainz.
 
 ![Docker Pulls](https://img.shields.io/docker/pulls/thewicklowwolf/lidify) ![Issues](https://img.shields.io/github/issues/TheWicklowWolf/Lidify) ![PRs](https://img.shields.io/github/issues-pr/TheWicklowWolf/Lidify) ![Latest DockerHub Version](https://img.shields.io/docker/v/thewicklowwolf/lidify?sort=semver) ![Release Date](https://img.shields.io/github/release-date/thewicklowwolf/lidify) ![Image Size](https://img.shields.io/docker/image-size/thewicklowwolf/lidify/latest) ![Workflow Status](https://img.shields.io/github/actions/workflow/status/TheWicklowWolf/Lidify/main.yml) ![Forks](https://img.shields.io/github/forks/TheWicklowWolf/Lidify?style=flat) ![GitHub stars](https://img.shields.io/github/stars/TheWicklowWolf/Lidify?style=flat)
 
@@ -37,7 +37,7 @@
 <img src="https://github.com/TheWicklowWolf/BookBounty/blob/main/src/static/bookbounty.png" alt="image" width="400">
 </div>
 
-[**BookBounty**](https://github.com/TheWicklowWolf/BookBounty) - Retrieve missing Readarr books from Library Genesis.
+[**BookBounty**](https://github.com/TheWicklowWolf/BookBounty) - Retrieve missing Readarr/Chaptarr books from Annas Archive/Library Genesis.
 
 ![Docker Pulls](https://img.shields.io/docker/pulls/thewicklowwolf/bookbounty) ![Issues](https://img.shields.io/github/issues/TheWicklowWolf/BookBounty) ![PRs](https://img.shields.io/github/issues-pr/TheWicklowWolf/BookBounty) ![Latest DockerHub Version](https://img.shields.io/docker/v/thewicklowwolf/bookbounty?sort=semver) ![Release Date](https://img.shields.io/github/release-date/thewicklowwolf/bookbounty) ![Image Size](https://img.shields.io/docker/image-size/thewicklowwolf/bookbounty/latest) ![Workflow Status](https://img.shields.io/github/actions/workflow/status/TheWicklowWolf/BookBounty/main.yml) ![Forks](https://img.shields.io/github/forks/TheWicklowWolf/BookBounty?style=flat) ![GitHub stars](https://img.shields.io/github/stars/TheWicklowWolf/BookBounty?style=flat)
 
@@ -57,7 +57,7 @@
 <img src="https://github.com/TheWicklowWolf/SpotTube/blob/main/src/static/spottube.png" alt="image" width="400">
 </div>
 
-[**SpotTube**](https://github.com/TheWicklowWolf/SpotTube) - Download Spotify playlists, artists, albums, or tracks via yt-dlp.
+[**SpotTube**](https://github.com/TheWicklowWolf/SpotTube) - Download Spotify/YouTube playlists, artists, albums, or tracks via yt-dlp.
 
 ![Docker Pulls](https://img.shields.io/docker/pulls/thewicklowwolf/spottube) ![Issues](https://img.shields.io/github/issues/TheWicklowWolf/SpotTube) ![PRs](https://img.shields.io/github/issues-pr/TheWicklowWolf/SpotTube) ![Latest DockerHub Version](https://img.shields.io/docker/v/thewicklowwolf/spottube?sort=semver) ![Release Date](https://img.shields.io/github/release-date/thewicklowwolf/spottube) ![Image Size](https://img.shields.io/docker/image-size/thewicklowwolf/spottube/latest) ![Workflow Status](https://img.shields.io/github/actions/workflow/status/TheWicklowWolf/SpotTube/main.yml) ![Forks](https://img.shields.io/github/forks/TheWicklowWolf/SpotTube?style=flat) ![GitHub stars](https://img.shields.io/github/stars/TheWicklowWolf/SpotTube?style=flat)
 
@@ -77,7 +77,7 @@
 <img src="https://github.com/TheWicklowWolf/eBookBuddy/blob/main/src/static/ebookbuddy.png" alt="image" width="400">
 </div>
 
-[**eBookBuddy**](https://github.com/TheWicklowWolf/eBookBuddy) - Book discovery tool that provides recommendations based on selected Readarr books, using Goodreads.
+[**eBookBuddy**](https://github.com/TheWicklowWolf/eBookBuddy) - Book discovery tool that provides recommendations based on selected Readarr/Chaptarr books, using Goodreads.
 
 ![Docker Pulls](https://img.shields.io/docker/pulls/thewicklowwolf/ebookbuddy) ![Issues](https://img.shields.io/github/issues/TheWicklowWolf/eBookBuddy) ![PRs](https://img.shields.io/github/issues-pr/TheWicklowWolf/eBookBuddy) ![Latest DockerHub Version](https://img.shields.io/docker/v/thewicklowwolf/ebookbuddy?sort=semver) ![Release Date](https://img.shields.io/github/release-date/thewicklowwolf/eBookBuddy) ![Image Size](https://img.shields.io/docker/image-size/thewicklowwolf/ebookbuddy/latest) ![Workflow Status](https://img.shields.io/github/actions/workflow/status/TheWicklowWolf/eBookBuddy/main.yml) ![Forks](https://img.shields.io/github/forks/TheWicklowWolf/eBookBuddy?style=flat) ![GitHub stars](https://img.shields.io/github/stars/TheWicklowWolf/eBookBuddy?style=flat)
 

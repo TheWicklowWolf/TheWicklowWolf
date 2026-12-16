@@ -153,6 +153,6 @@
 # Summary  
 ### Total Open Issues: 0  
 No open issues found.  
-### Total Open PRs: 0  
-No open PRs found.  
-#### Last Updated: 13:05:19 on 15-Dec-2026
+### Total Open PRs: 1  
+- Huntorr - fix: refresh libraries with the settings saved in the UI (https://github.com/TheWicklowWolf/Huntorr/pull/28)  
+#### Last Updated: 06:51:19 on 16-Dec-2026

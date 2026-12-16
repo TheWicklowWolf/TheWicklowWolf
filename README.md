@@ -153,7 +153,6 @@
 # Summary  
 ### Total Open Issues: 0  
 No open issues found.  
-### Total Open PRs: 2  
-- eBookBuddy - Bump python-socketio from 5.19.0 to 5.19.1 (https://github.com/TheWicklowWolf/eBookBuddy/pull/23)
-- Lidify - Bump python-socketio from 5.19.0 to 5.19.1 (https://github.com/TheWicklowWolf/Lidify/pull/57)  
-#### Last Updated: 17:44:31 on 16-Dec-2026
+### Total Open PRs: 0  
+No open PRs found.  
+#### Last Updated: 23:39:03 on 16-Dec-2026
